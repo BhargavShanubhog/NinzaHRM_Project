@@ -1,6 +1,7 @@
 package Baseclass;
 
 import java.util.HashMap;
+
 import java.util.Map;
 
 import org.openqa.selenium.WebDriver;
@@ -27,12 +28,12 @@ import com.beust.jcommander.Parameter;
 import GenericUtility.ExcelUtility;
 import GenericUtility.JsonFile;
 import POM.CreateProjectTest;
-import POM.Homepage;
+
 import POM.LoginPage;
-//import GenericUtility.DataBaseUtility;
+
 import GenericUtility.FileUtility;
 import GenericUtility.JavaUtility;
-//import generic.UtilityClassObjects;
+
 import GenericUtility.WebDriverUtility;
 
 public class BaseClass {
@@ -123,7 +124,7 @@ public class BaseClass {
 		CreateProjectTest ex=new CreateProjectTest(driver);
 		driver.manage().window().maximize();
 		sdriver=driver;
-		//UtilityClassObjects.setDriver(driver);
+		
 		
 	}
 	

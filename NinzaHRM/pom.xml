@@ -61,10 +61,6 @@
     <artifactId>lombok</artifactId>
     <version>1.18.38</version>
 </dependency>
-   	<dependency>
-   		<groupId>com.TekPyramid.in</groupId>
-   		<artifactId>GenericUtility</artifactId>
-   		<version>0.0.1-SNAPSHOT</version>
-   	</dependency>
+   
    </dependencies>
 </project>
