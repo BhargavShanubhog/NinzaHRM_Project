@@ -143,7 +143,7 @@ public class BaseClass {
 		String PASSWORD = System.getProperty("password",f.getDataFromProperties("password"));
          driver.get(URL);
 		
-		driver.manage().window().maximize();
+		
 		w.Implicit(driver);
 		LoginPage l=new LoginPage(driver);
 		l.SignIn(USERNAME, PASSWORD);
